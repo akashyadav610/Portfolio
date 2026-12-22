@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Akash Yadav - Software Engineer Portfolio">
+  <title>Akash Yadav | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-mark">A</span>
+      <span>AKASH<span class="brand-accent">.</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="admin-trigger" id="openAdmin">⚙ Admin</button>
+      <a class="header-cta" href="#contact">Let's Talk ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">
+          <span class="pulse"></span>
+          AVAILABLE FOR OPPORTUNITIES
+        </p>
+
+        <h1>
+          Hi, I'm
+          <span class="gradient-text">Akash Yadav</span><br>
+          <span class="outline-text">Software Engineer</span>
+        </h1>
+
+        <p class="hero-description">
+          I build modern, responsive and user-friendly digital
+          experiences with clean code and creative thinking.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#projects">
+            Explore My Work ↗
+          </a>
+          <a class="button button-ghost" href="#contact">
+            Contact Me
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>WEB DEVELOPMENT</span>
+          <i></i>
+          <span>PROBLEM SOLVING</span>
+          <i></i>
+          <span>CONTINUOUS LEARNING</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+
+        <div class="profile-frame">
+          <img
+            id="profileImage"
+            src="akash.jpeg"
+            alt="Akash Yadav"
+            onerror="this.style.display='none';document.getElementById('photoFallback').style.display='grid'"
+          >
+          <div id="photoFallback" class="photo-fallback">AY</div>
+        </div>
+
+        <div class="floating-tag tag-top">✦ Creative Developer</div>
+        <div class="floating-tag tag-bottom">⌘ Building the future</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / INTRODUCTION</p>
+        <h2>About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-card reveal">
+        <div class="about-symbol">✦</div>
+
+        <div>
+          <h3>Turning ideas into digital experiences.</h3>
+
+          <p>
+            I'm Akash Yadav, a software engineer and web developer
+            interested in creating practical websites and applications.
+            I enjoy learning new technologies, solving problems and
+            building projects that deliver a useful experience.
+          </p>
+
+          <div class="about-chips">
+            <span>Web Developer</span>
+            <span>B.Tech (CSE)</span>
+            <span>Creative Thinker</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section-wrap section-block" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / MY JOURNEY</p>
+        <h2>Education & <span class="gradient-text">Learning</span></h2>
+        <p class="section-subtitle">
+          A snapshot of my academic journey.
+        </p>
+      </div>
+
+      <div class="education-grid" id="educationList"></div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section-wrap section-block" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 / WHAT I DO</p>
+        <h2>Skills & <span class="gradient-text">Tools</span></h2>
+      </div>
+
+      <div class="skills-grid" id="skillsList"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">04 / SELECTED WORK</p>
+        <h2>Projects & <span class="gradient-text">Experience</span></h2>
+        <p class="section-subtitle">
+          Explore selected work and company/project experience.
+        </p>
+      </div>
+
+      <div class="project-switcher reveal">
+        <button class="project-tab active" data-project="combo">
+          Combo Web
+        </button>
+        <button class="project-tab" data-project="portfolio">
+          Portfolio Website
+        </button>
+        <button class="project-tab" data-project="learning">
+          Learning Projects
+        </button>
+      </div>
+
+      <div class="project-panel active" id="combo">
+        <div class="project-card">
+          <div class="project-number">PROJECT 01</div>
+          <h3>Combo Web Developers</h3>
+          <p>
+            A web development project focused on presenting services,
+            templates and a professional online presence.
+          </p>
+          <a href="https://akashyadav610.github.io/combo-web/"
+             target="_blank" rel="noopener">
+            Visit Project ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="project-panel" id="portfolio">
+        <div class="project-card">
+          <div class="project-number">PROJECT 02</div>
+          <h3>Personal Portfolio</h3>
+          <p>
+            This portfolio showcases my profile, education, skills
+            and selected projects.
+          </p>
+          <a href="#home">View This Website ↗</a>
+        </div>
+      </div>
+
+      <div class="project-panel" id="learning">
+        <div class="project-card">
+          <div class="project-number">PROJECT 03</div>
+          <h3>Web & Software Practice</h3>
+          <p>
+            Hands-on practice with HTML, CSS, JavaScript and
+            software development fundamentals.
+          </p>
+          <a href="#contact">Discuss a Project ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section-wrap section-block" id="contact">
+      <div class="contact-card reveal">
+        <div>
+          <p class="eyebrow">05 / GET IN TOUCH</p>
+          <h2>
+            Have a project<br>
+            <span class="gradient-text">in mind?</span>
+          </h2>
+          <p class="section-subtitle">
+            Let's connect and create something meaningful.
+          </p>
+        </div>
+
+        <div class="contact-details">
+          <a href="mailto:akashyadav723003@gmail.com">
+            ✉ akashyadav723003@gmail.com
+          </a>
+
+          <a href="tel:+919719723003">
+            ☎ +91 9719723003
+          </a>
+
+          <a class="button button-primary"
+             href="https://wa.me/919719723003"
+             target="_blank" rel="noopener">
+            Message on WhatsApp ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Akash Yadav. All rights reserved.</span>
+    <span>Designed & developed with <b>♥</b></span>
+  </footer>
+
+  <!-- ADMIN LOGIN MODAL -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <div class="admin-window">
+
+      <button class="modal-close" id="closeAdmin">×</button>
+
+      <!-- LOGIN -->
+      <div id="loginScreen">
+        <p class="eyebrow">PRIVATE CONTROL CENTER</p>
+        <h2>Admin <span class="gradient-text">Login</span></h2>
+        <p class="muted">Sign in to manage your portfolio content.</p>
+
+        <form id="loginForm" class="admin-form">
+          <label>
+            Admin ID
+            <input id="adminId" autocomplete="username"
+                   required placeholder="Enter admin ID">
+          </label>
+
+          <label>
+            Password
+            <input id="adminPassword" type="password"
+                   autocomplete="current-password"
+                   required placeholder="Enter password">
+          </label>
+
+          <p class="login-error" id="loginError"></p>
+
+          <button class="button button-primary full-button" type="submit">
+            Login to Dashboard
+          </button>
+        </form>
+
+        <p class="security-note">
+          Demo login: credentials are checked in browser JavaScript.
+          Do not use this as production security.
+        </p>
+      </div>
+
+      <!-- DASHBOARD -->
+      <div id="dashboardScreen" hidden>
+
+        <div class="dashboard-title">
+          <div>
+            <p class="eyebrow">PORTFOLIO CONTROL CENTER</p>
+            <h2>Admin Dashboard</h2>
+          </div>
+
+          <button class="button button-ghost small-button" id="logoutBtn">
+            Logout
+          </button>
+        </div>
+
+        <div class="admin-tabs">
+          <button class="admin-tab active" data-tab="educationAdmin">
+            Education
+          </button>
+          <button class="admin-tab" data-tab="skillsAdmin">
+            Skills
+          </button>
+          <button class="admin-tab" data-tab="projectsAdmin">
+            Projects
+          </button>
+          <button class="admin-tab" data-tab="profileAdmin">
+            Profile
+          </button>
+        </div>
+
+        <!-- EDUCATION ADMIN -->
+        <section class="admin-panel active" id="educationAdmin">
+          <h3>Education & Marks</h3>
+
+          <form id="educationForm" class="editor-form">
+            <input type="hidden" id="educationIndex">
+
+            <label>
+              Qualification
+              <input id="eduTitle" required placeholder="10th Class">
+            </label>
+
+            <label>
+              Board / Institute
+              <input id="eduInstitute" required placeholder="UP Board">
+            </label>
+
+            <label>
+              Marks / CGPA / Grade
+              <input id="eduResult" required placeholder="78.83%">
+            </label>
+
+            <label>
+              Additional details
+              <input id="eduDetails" placeholder="Optional details">
+            </label>
+
+            <div class="form-buttons">
+              <button class="button button-primary" id="educationSubmit">
+                Add Education
+              </button>
+
+              <button type="button" class="button button-ghost"
+                      id="educationCancel" hidden>
+                Cancel
+              </button>
+            </div>
+          </form>
+
+          <div class="admin-records" id="educationRecords"></div>
+        </section>
+
+        <!-- SKILLS ADMIN -->
+        <section class="admin-panel" id="skillsAdmin">
+          <h3>Skills Manager</h3>
+
+          <form id="skillForm" class="editor-form">
+            <input type="hidden" id="skillIndex">
+
+            <label>
+              Skill name
+              <input id="skillName" required placeholder="JavaScript">
+            </label>
+
+            <label>
+              Skill level (0–100)
+              <input id="skillLevel" type="number"
+                     min="0" max="100" required placeholder="80">
+            </label>
+
+            <div class="form-buttons">
+              <button class="button button-primary" id="skillSubmit">
+                Add Skill
+              </button>
+
+              <button type="button" class="button button-ghost"
+                      id="skillCancel" hidden>
+                Cancel
+              </button>
+            </div>
+          </form>
+
+          <div class="admin-records" id="skillRecords"></div>
+        </section>
+
+        <!-- PROJECT ADMIN -->
+        <section class="admin-panel" id="projectsAdmin">
+          <h3>Project Manager</h3>
+
+          <form id="projectForm" class="editor-form">
+            <input type="hidden" id="projectIndex">
+
+            <label>
+              Project title
+              <input id="projectTitle" required>
+            </label>
+
+            <label>
+              Short description
+              <textarea id="projectDescription" rows="3" required></textarea>
+            </label>
+
+            <label>
+              Project URL
+              <input id="projectUrl" type="url"
+                     placeholder="https://example.com">
+            </label>
+
+            <div class="form-buttons">
+              <button class="button button-primary" id="projectSubmit">
+                Add Project
+              </button>
+
+              <button type="button" class="button button-ghost"
+                      id="projectCancel" hidden>
+                Cancel
+              </button>
+            </div>
+          </form>
+
+          <div class="admin-records" id="projectRecords"></div>
+        </section>
+
+        <!-- PROFILE ADMIN -->
+        <section class="admin-panel" id="profileAdmin">
+          <h3>Profile Details</h3>
+
+          <form id="profileForm" class="editor-form">
+            <label>
+              Display name
+              <input id="profileName" required>
+            </label>
+
+            <label>
+              Role / headline
+              <input id="profileRole" required>
+            </label>
+
+            <label>
+              About text
+              <textarea id="profileAbout" rows="4" required></textarea>
+            </label>
+
+            <label>
+              Email
+              <input id="profileEmail" type="email" required>
+            </label>
+
+            <label>
+              Phone
+              <input id="profilePhone" required>
+            </label>
+
+            <button class="button button-primary">
+              Save Profile
+            </button>
+          </form>
+
+          <p class="security-note">
+            Profile changes are saved in this browser.
+          </p>
+        </section>
+
+        <div class="dashboard-bottom">
+          <button class="text-button" id="resetDefaults">
+            Restore default content
+          </button>
+
+          <span id="saveStatus">Changes save automatically.</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
